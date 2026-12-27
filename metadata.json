@@ -1,0 +1,6 @@
+{
+  "name": "BillSplit",
+  "description": "Smart bill calculator PWA for iOS supporting VAT, Service Charge, Discounts, and 4 split modes with exact satang arithmetic.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
